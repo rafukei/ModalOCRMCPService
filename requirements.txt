@@ -1,0 +1,6 @@
+modal>=0.66,<2
+mcp[server]>=1.1,<2
+pdf2image>=1.16,<2
+Pillow>=10,<13
+python-dotenv>=1.0,<2
+pydantic>=2,<3
